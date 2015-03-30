@@ -1,7 +1,6 @@
 ### Table of content
 [Database](## How are things stored in the database?)
 
-
 ## How are things stored in the database?
 
 There are 9 tables in the database. The detailed definition data type and constraints can be found in the files db/db_schema.mwb and tasklog.sql. Here, we document what each table/field is used for. 
@@ -75,9 +74,10 @@ _Foreign key: userid is a foreign key from the user table. Updates/deletes are c
 _Examples of events that can be logged:_
 
 What can happen during user interaction with a search system:
+
 1. user issues a query -> SERP loads
 
-2. user clicks on a result -> result page lands (-> user goes back to SERP -> SERP loads)
+2. user clicks on a result -> result page lands (-> user goes back to SERP -> SERP loads) or (->user goes to another page)
 
 3. user clicks on pagination -> SERP loads
 
