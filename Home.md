@@ -77,7 +77,7 @@ What can happen during user interaction with a search system:
 
 1. user issues a query -> SERP loads
 
-2. user clicks on a result -> result page lands (-> user goes back to SERP -> SERP loads) or (->user goes to another page)
+2. user clicks on a result -> result page lands (-> user goes back to SERP -> SERP loads). User can also goes from one result page to some other web pages, but this has nothing to do with the search engine anymore. 
 
 3. user clicks on pagination -> SERP loads
 
@@ -89,9 +89,10 @@ What can happen during user interaction with a search system:
 |serp | load | previous url | It could by query, query suggestion, pagination, or webpage (e.g., when return from a clicked result) | The SERP page content, e.g., as html| current url| 
 |pager| click |previous url | SERP | page number | current url|
 |query seggestion | click |previous url | SERP | queryid, queryType: query suggestion | current url|
-|webpage|load|previous url | SERP or webpage | none | current url| 
+|webpage|load|previous url | SERP | time loaded| current url| 
+|webpage|focus/focus out| previous url|SERP/other (a page may be open from a SERP but then user goes to other tabs and then come back later)| time | current url| 
 
-**eventLog**: similar as searchLog, but with some more logging options, and extra fields:
+**eventLog**: similar as searchLog, but with some more logging options and extra fields:
 * device - in case we go for multiple device types, e.g., mobile/tablet/computer
 
 **anno_task_query**: annotation of query - task relation.
