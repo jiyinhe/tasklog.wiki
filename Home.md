@@ -77,7 +77,7 @@ What can happen during user interaction with a search system:
 
 1. user issues a query -> SERP loads
 
-2. user clicks on a result -> result page lands (-> user goes back to SERP -> SERP loads). User can also goes from one result page to some other web pages, but this has nothing to do with the search engine anymore. 
+2. user clicks on a result -> result page lands (-> user goes back to SERP -> SERP loads). User can also go from one result page to some other web pages, but this has nothing to do with the search engine anymore. 
 
 3. user clicks on pagination -> SERP loads
 
