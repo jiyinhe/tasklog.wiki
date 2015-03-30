@@ -1,5 +1,6 @@
 ### Table of content
-[Database](# How are things stored in the database?)
+[Database](## How are things stored in the database?)
+
 
 ## How are things stored in the database?
 
@@ -75,8 +76,11 @@ _Examples of events that can be logged:_
 
 What can happen during user interaction with a search system:
 1. user issues a query -> SERP loads
+
 2. user clicks on a result -> result page lands (-> user goes back to SERP -> SERP loads)
+
 3. user clicks on pagination -> SERP loads
+
 4. user clicks on query suggestion -> SERP loads
 
 |element|event|referer|refererType|info|url|
@@ -84,7 +88,8 @@ What can happen during user interaction with a search system:
 |querybox| query | none | none | queryid, queryType: user | URL of the search engine|
 |serp | load | previous url | It could by query, query suggestion, pagination, or webpage (e.g., when return from a clicked result) | The SERP page content, e.g., as html| current url| 
 |pager| click |previous url | SERP | page number | current url|
-|query seggestion | previous url | SERP | queryid, queryType: query suggestion | current url|
+|query seggestion | click |previous url | SERP | queryid, queryType: query suggestion | current url|
+|webpage|load|previous url | SERP or webpage | none | current url| 
 
 **eventLog**: similar as searchLog, but with some more logging options, and extra fields:
 * device - in case we go for multiple device types, e.g., mobile/tablet/computer
